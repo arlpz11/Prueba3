@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <title>Estructura HTML5 con secciones</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #ff0080;
+      color: #fff;
+      padding: 20px;
+    }
+
+    header h1 {
+      margin-bottom: 10px;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 15px;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    section {
+      padding: 40px;
+      min-height: 200px;
+    }
+
+    #inicio {
+      background: #8892c6;
+    }
+
+    #servicios {
+      background: #dd90d8;
+    }
+
+    #contacto {
+      background: #8892c6;
+    }
+
+    footer {
+      background: #ff0080;
+      color: #fff;
+      text-align: center;
+      padding: 15px;
+    }
+  </style>
+</head>
+<body>
+  
+  <header>
+    <h1>Mi Página Web</h1>
+    <nav>
+      <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="inicio">
+    <h2>Inicio</h2>
+    <p>Bienvenido a mi página web. Aquí encontrarás información de interés.</p>
+  </section>
+
+  <section id="servicios">
+    <h2>Servicios</h2>
+    <p>Ofrecemos distintos servicios adaptados a tus necesidades.</p>
+  </section>
+
+  <section id="contacto">
+    <h2>Contacto</h2>
+    <p>Puedes ponerte en contacto con nosotros a través de aragonlop@alu.edu.gva.es</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 </p>
+  </footer>
+
+</body>
+</html>
